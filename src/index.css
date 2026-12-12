@@ -1,0 +1,115 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing:border-box;
+}
+body{
+  font-family:'Courier New', Courier, monospace;
+}
+.app{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.todo{
+  display: flex;
+  flex-direction: column;
+  width:750px;
+  min-height: 500px;
+  border-radius: 10px;
+  padding: 10px;
+  background-color:wheat;
+}
+
+.input{
+  display: flex;
+  flex-direction: column;;
+}
+.todo-input{
+  display: flex;
+}
+input{
+  padding: 10px;
+  border-radius: 5px;
+  margin-top:5px;
+  width: 300px;
+  font-size: 16px;
+}
+
+.add-btn{
+  padding: 10px;
+  border-radius: 5px;
+  height:40px;
+  width: 70px;
+  margin-top: 24px;
+  margin-left:15px;
+  font-weight: bold;
+  border: 0.5px solid black;
+}
+
+.todo-item{
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.pending{
+  background-color: yellow;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.completed{
+  background-color: green;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+
+.todo-input{
+  margin-top: 10px;
+}
+.delete-btn{
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 24px;
+  margin-left:15px;
+  font-weight: bold;
+  border: 0.5px solid black;
+}
+
+.pending-btn{
+  padding: 10px;
+  border-radius: 5px;
+  height:60px;
+  width: 70px;
+  margin-top: 24px;
+  margin-left:15px;
+  font-weight: bold;
+  border: 0.5px solid black;
+
+}
+.completed-btn{
+  padding: 10px;
+  border-radius: 5px;
+  height:60px;
+  width: 70px;
+  margin-top: 24px;
+  margin-left:15px;
+  font-weight: bold;
+  border: 0.5px solid black;
+
+}
+.show-all-tasks-btn{
+    padding: 10px;
+  border-radius: 5px;
+  height:60px;
+  width: 70px;
+  margin-top: 24px;
+  margin-left:15px;
+  font-weight: bold;
+  border: 0.5px solid black;
+
+}
